@@ -5,19 +5,21 @@
 
 ## Engine & Language
 
-- **Engine**: [TO BE CONFIGURED — run /setup-engine]
-- **Language**: [TO BE CONFIGURED]
-- **Rendering**: [TO BE CONFIGURED]
-- **Physics**: [TO BE CONFIGURED]
+- **Engine**: Unity 2022.3 LTS
+- **Language**: C#
+- **Rendering**: URP (Universal Render Pipeline)
+- **Physics**: Unity Physics (PhysX)
 
 ## Naming Conventions
 
-- **Classes**: [TO BE CONFIGURED]
-- **Variables**: [TO BE CONFIGURED]
-- **Signals/Events**: [TO BE CONFIGURED]
-- **Files**: [TO BE CONFIGURED]
-- **Scenes/Prefabs**: [TO BE CONFIGURED]
-- **Constants**: [TO BE CONFIGURED]
+- **Classes**: PascalCase (e.g., `CatController`)
+- **Public Fields/Properties**: PascalCase (e.g., `HappinessLevel`)
+- **Private Fields**: _camelCase (e.g., `_happinessLevel`)
+- **Methods**: PascalCase (e.g., `PetCat()`)
+- **Events**: PascalCase with `On` prefix (e.g., `OnCatPetted`)
+- **Files**: PascalCase matching class (e.g., `CatController.cs`)
+- **Prefabs**: PascalCase (e.g., `CatPrefab`)
+- **Constants**: PascalCase or UPPER_SNAKE_CASE (e.g., `MaxCats`)
 
 ## Performance Budgets
 
@@ -26,9 +28,12 @@
 - **Draw Calls**: [TO BE CONFIGURED]
 - **Memory Ceiling**: [TO BE CONFIGURED]
 
+> Typical targets for a 2D cozy game: 60fps / 16.6ms frame budget.
+> Want to set these now? Use `/architecture-decision` to formalize.
+
 ## Testing
 
-- **Framework**: [TO BE CONFIGURED]
+- **Framework**: NUnit (Unity Test Framework)
 - **Minimum Coverage**: [TO BE CONFIGURED]
 - **Required Tests**: Balance formulas, gameplay systems, networking (if applicable)
 

@@ -21,7 +21,7 @@ Paw Haven — cozy sim с тактильным ядром (глажка кото
 
 | # | System Name | Category | Priority | Status | Design Doc | Depends On |
 |---|-------------|----------|----------|--------|------------|------------|
-| 1 | Cat Data & Spawning | Core | MVP | Not Started | -- | -- |
+| 1 | Cat Data & Spawning | Core | MVP | Designed | design/gdd/cat-data-spawning.md | -- |
 | 2 | Cat Personality | Gameplay | MVP | Not Started | -- | Cat Data & Spawning |
 | 3 | Cat Needs | Gameplay | MVP | Not Started | -- | Cat Data & Spawning, Day Cycle |
 | 4 | Petting System | Gameplay | MVP | Not Started | -- | Cat Personality, Cat Needs |
@@ -161,10 +161,10 @@ None found. The dependency graph is a clean DAG (directed acyclic graph).
 | Metric | Count |
 |--------|-------|
 | Total systems identified | 20 |
-| Design docs started | 0 |
+| Design docs started | 1 |
 | Design docs reviewed | 0 |
 | Design docs approved | 0 |
-| MVP systems designed | 0/9 |
+| MVP systems designed | 1/9 |
 | Vertical Slice systems designed | 0/6 |
 
 ---
